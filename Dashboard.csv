@@ -1,0 +1,59 @@
+KEY PERFORMANCE INDICATOR 
+,Nifty50,NiftyBank,Gold,LiquidFund,USDINR,Bitcoin,NiftyIT,Brent
+Sharpe ratio,0.46916,0.46192,0.924961,-12.929843,-0.509777,1.023037,0.301471,0.441369
+Volatility (latest 12m rolling),0.16214,0.222128,0.229648,0.00596,0.043837,0.336982,0.253948,0.65814
+Max drawdown,-0.293439,-0.404757,-0.190284,-1e-05,-0.072168,-0.755744,-0.329394,-0.725097
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LABEL,Select a regime,,"Choose a regime in B23 (now includes ""Slowdown (any)""). Rows 42+ update from it."
+,Expansion + High Inflation
+Nifty50 return,0.001927
+Nifty50 bank returnj,0.003976
+Gold return,0.011174
+Liquid Fund return,0.003438
+USDINR return,0.004322
+Bitcoing return,0.04252
+Nifty IT return,0.000134
+Brent return,0.02823
+Nifty50 volatality,0.139361
+Nifty50 bank volatality,0.183467
+Gold volatality,0.110396
+Liquid Fund volatality,0.001667
+USDINR volatality,0.057133
+Bitcoing volatality,0.698302
+Nifty IT volatality,0.195185
+Brent volatality,0.324417
+
+
+PORTFOLIO FOR SELECTED REGIME
+Months in selected regime,16
+Portfolio avg monthly return,0.007298
+Portfolio avg rolling volatility (annualised),0.095563
+Worst portfolio drawdown in regime,-0.102464
+
+
+CORRELATION MATRIX FOR SELECTED REGIME
+Monthly returns; blank cells mean the regime has no data
+,Nifty50,NiftyBank,Gold,LiquidFund,USDINR,Bitcoin,NiftyIT,Brent
+Nifty50,1,0.906034,-0.29313,0.247184,-0.494365,0.231086,0.274626,0.218704
+NiftyBank,0.906034,1,-0.493768,0.138017,-0.545663,0.167133,-0.005603,0.151583
+Gold,-0.29313,-0.493768,1,-0.098729,0.471726,0.168213,0.24751,-0.100794
+LiquidFund,0.247184,0.138017,-0.098729,1,-0.145822,0.236654,0.644271,0.243244
+USDINR,-0.494365,-0.545663,0.471726,-0.145822,1,-0.365799,0.032643,-0.088049
+Bitcoin,0.231086,0.167133,0.168213,0.236654,-0.365799,1,0.322558,-0.235506
+NiftyIT,0.274626,-0.005603,0.24751,0.644271,0.032643,0.322558,1,0.306218
+Brent,0.218704,0.151583,-0.100794,0.243244,-0.088049,-0.235506,0.306218,1

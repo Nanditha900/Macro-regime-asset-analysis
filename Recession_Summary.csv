@@ -1,0 +1,32 @@
+"Recession loss estimate for the portfolio (historical, not a forecast)"
+Portfolio weights are set on the Weights sheet. Slowdown = GDP YoY below the threshold in Master monthly.
+
+Slowdown episode,Start,End,Months,Portfolio loss over episode
+Episode 1 (2019-20 slowdown + COVID shock),2019-10-01,2021-03-01,18,0.417278
+Episode 2 (2022 slowdown),2022-07-01,2022-09-01,3,0.03071
+
+Worst portfolio drawdown during any slowdown month,,,,-0.21056
+Average monthly portfolio return in slowdown months,,,,0.020212
+"Same, for Nifty50 (comparison)",,,,0.018818
+Illustrative 6-month loss at the slowdown average (not a forecast),,,,0.127567
+
+Which asset drove the slowdown result
+Asset,Weight,Avg return in slowdown months,Contribution (weight x return),Share of total
+Nifty50,0.4,0.018818,0.007527,0.372415
+NiftyBank,0.1,0.020972,0.002097,0.103761
+Gold,0.2,0.007328,0.001466,0.072515
+LiquidFund,0.1,0.002237,0.000224,0.011069
+USDINR,0,0.003577,0,0
+Bitcoin,0.05,0.116461,0.005823,0.2881
+NiftyIT,0.1,0.025878,0.002588,0.128032
+Brent,0.05,0.009745,0.000487,0.024108
+Total (equals the portfolio average in slowdown months),,,0.020212,Check OK
+"Negative share = asset lowered the portfolio. Share uses the total, so it is only meaningful when the total is negative."
+
+Portfolio vs individual assets by regime (average monthly return)
+Regime,Months,Portfolio,Nifty50,Gold,Bitcoin
+Expansion + Normal Inflation,75,0.013242,0.010467,0.017868,0.049621
+Expansion + High Inflation,16,0.007298,0.001927,0.011174,0.04252
+Slowdown + Normal Inflation,15,0.029439,0.030244,0.002846,0.158308
+Slowdown + High Inflation,6,-0.002857,-0.009747,0.018535,0.011842
+"Note: ""Slowdown + High Inflation"" contains only a handful of months. Read its numbers as indicative, not reliable."

@@ -1,0 +1,7 @@
+Portfolio weights (inputs: edit the yellow cells)
+Asset,Nifty50,NiftyBank,Gold,LiquidFund,USDINR,Bitcoin,NiftyIT,Brent
+Weight,0.4,0.1,0.2,0.1,0,0.05,0.1,0.05
+Total (must be 100%),1
+Check,OK
+
+Assumes monthly rebalancing back to these weights.

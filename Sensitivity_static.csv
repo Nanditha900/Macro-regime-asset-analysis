@@ -1,0 +1,15 @@
+"Threshold sensitivity: STATIC values computed by a script, not live formulas"
+Weights used: the example weights on the Weights sheet. Re-run the script if you change weights or data.
+
+GDP threshold,CPI threshold,Months in Slowdown+High,"Portfolio avg, Slowdown+High","Gold avg, Slowdown+High",Months in Slowdown (any),"Portfolio avg, Slowdown (any)","Gold avg, Expansion+Normal"
+0.03,0.05,11,0.018871,0.021304,12,0.024048,0.014614
+0.03,0.06,2,-0.014457,0.041518,12,0.024048,0.015128
+0.03,0.07,1,0.009775,0.041219,12,0.024048,0.014413
+0.04,0.05,18,0.016269,0.011893,21,0.020212,0.016626
+0.04,0.06,6,-0.002857,0.018535,21,0.020212,0.017868
+0.04,0.07,4,0.013201,0.021562,21,0.020212,0.017124
+0.05,0.05,24,0.012912,0.015752,27,0.016352,0.016626
+0.05,0.06,8,1.3e-05,0.023658,27,0.016352,0.017664
+0.05,0.07,4,0.013201,0.021562,27,0.016352,0.016359
+
+"Read this table: if the Gold result for Slowdown+High only holds at one threshold setting, the finding is fragile."

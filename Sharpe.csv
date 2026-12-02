@@ -1,0 +1,13 @@
+s
+Asset,annualixed return,Risk-Free Rate (avg Repo),Annualized Volatility,Sharpe Ratio
+Nifty50,0.127022,0.056325,0.150687,0.46916
+NiftyBank,0.152016,0.056325,0.20716,0.46192
+Gold,0.169648,0.056325,0.122516,0.924961
+LiquidFund,0.035629,0.056325,0.001601,-12.929843
+USDINR,0.033597,0.056325,0.044585,-0.509777
+Bitcoin,0.77358,0.056325,0.701103,1.023037
+NiftyIT,0.117153,0.056325,0.201769,0.301471
+Brent,0.199793,0.056325,0.325051,0.441369
+
+
+Note: Sharpe Ratio = (Annualized Return - Risk-Free Rate) / Annualized Volatility. Higher = better risk-adjusted return. Risk-free rate proxied using RBI Repo Rate.
